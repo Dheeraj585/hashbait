@@ -1,0 +1,21 @@
+.calculator-card {
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    max-width: 300px;
+    margin: 20px auto;
+    text-align: center;
+    background-color: #f9f9f9;
+}
+
+input, select, button {
+    margin: 10px 0;
+    padding: 8px;
+    width: 90%;
+}
+
+#result-display {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #333;
+}
