@@ -1,5 +1,5 @@
 let sum =0;
-let n1 =10;
+let n1 =12;
 let n2 =6;
 while(n1 > 0 && n2> 0){
     let d1 = n1 %10;
